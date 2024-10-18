@@ -1,6 +1,6 @@
 Welcome to the `air-quality-tests` wiki!
 
-This is a workshop, so it might be broken most of the time at the beginning. **Thank you for your patience until we make our first steps towards stability! **
+This is a workshop, so it might be broken most of the time at the beginning. **Thank you for your patience until we make our first steps towards stability!**
 # Table of Contents
 
 1. Architecture.
